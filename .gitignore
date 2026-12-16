@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.env
+# Scan output can contain client hostnames and IPs. Keep it out of git.
+reports/
+*.cbom.json
