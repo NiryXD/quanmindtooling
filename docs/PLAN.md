@@ -1,6 +1,6 @@
 # Build plan
 
-qready covers the discovery step of a PQC readiness assessment: find the quantum-vulnerable crypto on the wire and rank it. Inventory from containers and code is left to tools like PQCA/cbomkit-theia. qready's CBOM output is meant to merge with theirs.
+quanmindtooling covers the discovery step of a PQC readiness assessment: find the quantum-vulnerable crypto on the wire and rank it. Inventory from containers and code is left to tools like PQCA/cbomkit-theia. quanmindtooling's CBOM output is meant to merge with theirs.
 
 ## v0.1: active scanner
 

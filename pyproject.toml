@@ -3,7 +3,7 @@ requires = ["hatchling>=1.25"]
 build-backend = "hatchling.build"
 
 [project]
-name = "qready"
+name = "quanmindtooling"
 version = "0.0.1"
 description = "Find which network endpoints still use quantum-vulnerable key exchange, and rank what to fix first."
 readme = "README.md"
@@ -21,7 +21,7 @@ classifiers = [
 dev = ["pytest>=8", "ruff>=0.6"]
 
 [project.scripts]
-qready = "qready.cli:main"
+quanmindtooling = "quanmindtooling.cli:main"
 
 [tool.ruff]
 line-length = 100

@@ -1,7 +1,7 @@
 import pytest
 
-from qready import __version__
-from qready.cli import main
+from quanmindtooling import __version__
+from quanmindtooling.cli import main
 
 
 def test_version_flag(capsys: pytest.CaptureFixture[str]) -> None:
